@@ -281,6 +281,25 @@ export default function Home() {
           </div>
         )}
       </div>
+
+      {/* SEO Content Section */}
+      <section className="max-w-4xl mx-auto mt-16 pt-8 border-t border-gray-200 text-gray-600">
+        <h2 className="text-2xl font-bold text-gray-800 mb-4">How to Compare Swagger and OpenAPI Specifications?</h2>
+        <p className="mb-4">
+          The <strong>Swagger Diff Tool</strong> is the easiest way to detect breaking changes in your API.
+          Simply upload your old and new <strong>OpenAPI (formerly Swagger) specifications</strong> to identify
+          added, removed, or modified endpoints instantly.
+        </p>
+        <h2 className="text-2xl font-bold text-gray-800 mb-4">Why use an API Comparison Tool?</h2>
+        <ul className="list-disc pl-6 space-y-2 mb-6">
+          <li><strong>Performance Testing:</strong> Quickly identify new endpoints that need load testing scripts.</li>
+          <li><strong>API Versioning:</strong> ensuring your API updates don't inadvertently break existing clients.</li>
+          <li><strong>Documentation Review:</strong> Verify that all planned changes are correctly reflected in the spec.</li>
+        </ul>
+        <p>
+          Our tool supports JSON and YAML formats and works with all versions of OpenAPI (2.0 and 3.0+).
+        </p>
+      </section>
     </main>
   );
 }
